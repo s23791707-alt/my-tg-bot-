@@ -1,0 +1,6 @@
+telebot
+smtplib
+email.message
+Nominatim
+types
+openAI
